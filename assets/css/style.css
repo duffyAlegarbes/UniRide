@@ -1,0 +1,16 @@
+:root {
+    --primary: #ff5722;
+    --dark: #2d3436;
+    --light: #f4f4f4;
+    --white: #ffffff;
+}
+
+body { font-family: 'Segoe UI', sans-serif; background-color: var(--light); color: var(--dark); margin: 0; }
+.auth-container { max-width: 400px; margin: 50px auto; background: var(--white); padding: 2rem; border-radius: 8px; box-shadow: 0 4px 6px rgba(0,0,0,0.1); }
+h2 { color: var(--primary); text-align: center; }
+.btn-primary { background: var(--primary); border: none; color: white; padding: 10px 20px; width: 100%; border-radius: 4px; cursor: pointer; }
+.btn-primary:hover { background: #e64a19; }
+.form-group { margin-bottom: 15px; }
+input, select { width: 100%; padding: 10px; border: 1px solid #ddd; border-radius: 4px; box-sizing: border-box; }
+.alert { padding: 10px; margin-bottom: 10px; border-radius: 4px; }
+.alert-error { background: #ffdadb; color: #d63031; }
